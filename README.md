@@ -32,7 +32,7 @@ The following STRETCH features are implemented:
 
 Here's a video walkthrough showing all features working:
 
-[Video Walkthrough](https://drive.google.com/file/d/1Fuj0FfiJgK-3Q4BnDXTc-RM2LRCMq5CA/view?usp=sharing)
+[Video Walkthrough](https://drive.google.com/file/d/1KvlHv8hU2dn2-99Wp_kSfNCMgo1Vygbv/view?usp=sharing)
 
 ## Notes
 
